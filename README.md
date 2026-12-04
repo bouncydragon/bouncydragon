@@ -17,10 +17,12 @@
 
 Frontend Engineer with almost 10 years of experience building React and TypeScript applications for banking, wealth management, trading and healthcare clients.
 
-- Led frontend development of Metrobank's onboarding system, now used in 940+ branches.
-- Built portfolio, order and reporting features for a wealth management platform at Chelmer Ltd. (New Zealand).
-- Improved the speed of a real-time trading platform by 20% after profiling it with Lighthouse.
-- Built an accessible interface for senior doctors at Makati Medical Center.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/impact-dark.svg" />
+  <img src="assets/impact-light.svg" alt="Career impact: almost 10 years in frontend, an onboarding system used in 940+ Metrobank branches, a trading platform 20% faster, project setup 10% faster, defects debugged across 10+ production apps" width="100%" />
+</picture>
+
+Other work includes wealth management features at Chelmer Ltd. (New Zealand) and an accessible interface for senior doctors at Makati Medical Center.
 
 I focus on the parts of frontend work that users only notice when they go wrong: tested code (Jest, Cypress), accessible markup (WCAG), performance, and code the next engineer can follow. I also modernize legacy codebases, debug production issues across the stack, and mentor junior developers.
 
@@ -43,13 +45,47 @@ Full details are on my [LinkedIn](https://linkedin.com/in/duanecarycusi).
 
 ## Tech stack
 
-| | |
-| --- | --- |
-| **Languages** | TypeScript, JavaScript, HTML5, CSS3 / SCSS, Java |
-| **Frontend** | React, Next.js, Redux, Tailwind CSS, Vite |
-| **Backend and data** | Node.js, Supabase (Postgres, Auth, RLS), Stripe |
-| **Quality** | Jest, Cypress, WCAG accessibility, Lighthouse |
-| **Design and tooling** | Figma, Git, Claude Code |
+**Languages**
+
+<p>
+  <img src="assets/icons/typescript.svg" width="44" height="44" alt="TypeScript" title="TypeScript" />&nbsp;
+  <img src="assets/icons/javascript.svg" width="44" height="44" alt="JavaScript" title="JavaScript" />&nbsp;
+  <img src="assets/icons/html5.svg" width="44" height="44" alt="HTML5" title="HTML5" />&nbsp;
+  <img src="assets/icons/css3.svg" width="44" height="44" alt="CSS3" title="CSS3" />&nbsp;
+  <img src="assets/icons/sass.svg" width="44" height="44" alt="Sass" title="Sass" />&nbsp;
+  <img src="assets/icons/java.svg" width="44" height="44" alt="Java" title="Java" />&nbsp;
+</p>
+
+**Frontend**
+
+<p>
+  <img src="assets/icons/react.svg" width="44" height="44" alt="React" title="React" />&nbsp;
+  <img src="assets/icons/nextjs.svg" width="44" height="44" alt="Next.js" title="Next.js" />&nbsp;
+  <img src="assets/icons/redux.svg" width="44" height="44" alt="Redux" title="Redux" />&nbsp;
+  <img src="assets/icons/tailwindcss.svg" width="44" height="44" alt="Tailwind CSS" title="Tailwind CSS" />&nbsp;
+  <img src="assets/icons/vite.svg" width="44" height="44" alt="Vite" title="Vite" />&nbsp;
+</p>
+
+**Backend and data**
+
+<p>
+  <img src="assets/icons/nodejs.svg" width="44" height="44" alt="Node.js" title="Node.js" />&nbsp;
+  <img src="assets/icons/supabase.svg" width="44" height="44" alt="Supabase" title="Supabase" />&nbsp;
+  <img src="assets/icons/postgresql.svg" width="44" height="44" alt="PostgreSQL" title="PostgreSQL" />&nbsp;
+  <img src="assets/icons/stripe.svg" width="44" height="44" alt="Stripe" title="Stripe" />&nbsp;
+</p>
+
+**Quality, design and tooling**
+
+<p>
+  <img src="assets/icons/jest.svg" width="44" height="44" alt="Jest" title="Jest" />&nbsp;
+  <img src="assets/icons/cypress.svg" width="44" height="44" alt="Cypress" title="Cypress" />&nbsp;
+  <img src="assets/icons/figma.svg" width="44" height="44" alt="Figma" title="Figma" />&nbsp;
+  <img src="assets/icons/git.svg" width="44" height="44" alt="Git" title="Git" />&nbsp;
+  <img src="assets/icons/claude.svg" width="44" height="44" alt="Claude Code" title="Claude Code" />&nbsp;
+</p>
+
+Also: WCAG accessibility, Lighthouse performance profiling, WildFly and JBoss production support.
 
 ## Selected projects
 
