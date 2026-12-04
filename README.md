@@ -19,7 +19,7 @@ Frontend Engineer with almost 10 years of experience building React and TypeScri
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/impact-dark.svg" />
-  <img src="assets/impact-light.svg" alt="Career impact: almost 10 years in frontend, an onboarding system used in 940+ Metrobank branches, a trading platform 20% faster, project setup 10% faster, defects debugged across 10+ production apps" width="100%" />
+  <img src="assets/impact-light.svg" alt="Career impact: almost 10 years in frontend engineering; onboarding system live in 940+ Metrobank branches; trading platform 20% faster; project setup 10% faster; 10+ production apps supported" width="100%" />
 </picture>
 
 Other work includes wealth management features at Chelmer Ltd. (New Zealand) and an accessible interface for senior doctors at Makati Medical Center.
@@ -28,9 +28,8 @@ I focus on the parts of frontend work that users only notice when they go wrong:
 
 ## Currently
 
-- **Building [MarketCap](https://github.com/bouncydragon/marketcap-ai-demo):** a stock investing dashboard with live prices, a portfolio view and a paid watchlist. Next.js 16, React 19, Supabase (Auth, Postgres, row-level security) and Stripe.
 - **Working with AI tools:** using Claude Code and agentic workflows in day-to-day development.
-- **Open to** frontend engineering roles, including remote and contract work.
+- **Open to** frontend engineering roles internationally, including remote and contract work. Looking for visa sponsorship.
 
 ## Experience
 
@@ -86,14 +85,6 @@ Full details are on my [LinkedIn](https://linkedin.com/in/duanecarycusi).
 </p>
 
 Also: WCAG accessibility, Lighthouse performance profiling, WildFly and JBoss production support.
-
-## Selected projects
-
-| Project | Description |
-| --- | --- |
-| [marketcap-ai-demo](https://github.com/bouncydragon/marketcap-ai-demo) | Stock investing dashboard with live quotes, benchmarks, a paper-trading ticket and a Pro-only watchlist enforced in Postgres. Next.js, Supabase, Stripe, Finnhub. |
-
-Much of my professional work is on private client systems, so this list is short.
 
 ## Get in touch
 

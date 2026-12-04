@@ -1,34 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="170" viewBox="0 0 800 170" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="140" viewBox="0 0 800 140" role="img" aria-labelledby="t d">
 <title id="t">Career impact in numbers</title>
-<desc id="d">Almost 10 years in frontend engineering; onboarding system used in 940+ Metrobank branches; trading platform 20% faster; project setup 10% faster; defects debugged across 10+ production apps.</desc>
+<desc id="d">Almost 10 years in frontend engineering; onboarding system live in 940+ Metrobank branches; trading platform 20% faster; project setup 10% faster; 10+ production apps supported.</desc>
 <style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}</style>
-<rect x="0.0" y="1" width="150.4" height="168" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<rect x="0.0" y="1" width="150.4" height="138" rx="8" fill="#ffffff" stroke="#d0d7de"/>
 <rect x="16.0" y="18" width="28" height="3" rx="1.5" fill="#0969da"/>
-<text x="16.0" y="76" font-size="38" font-weight="700" fill="#1f2328">~10</text>
-<text x="16.0" y="104" font-size="12.5" fill="#59636e">years in frontend</text>
-<text x="16.0" y="122" font-size="12.5" fill="#59636e">engineering</text>
-<rect x="162.4" y="1" width="150.4" height="168" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="16.0" y="72" font-size="36" font-weight="700" fill="#1f2328">~10</text>
+<text x="16.0" y="98" font-size="12" fill="#59636e">Years in frontend</text>
+<text x="16.0" y="115" font-size="12" fill="#59636e">engineering</text>
+<rect x="162.4" y="1" width="150.4" height="138" rx="8" fill="#ffffff" stroke="#d0d7de"/>
 <rect x="178.4" y="18" width="28" height="3" rx="1.5" fill="#0969da"/>
-<text x="178.4" y="76" font-size="38" font-weight="700" fill="#1f2328">940+</text>
-<text x="178.4" y="104" font-size="12.5" fill="#59636e">branches using the</text>
-<text x="178.4" y="122" font-size="12.5" fill="#59636e">onboarding system I led</text>
-<text x="178.4" y="140" font-size="12.5" fill="#59636e">at Metrobank</text>
-<rect x="324.8" y="1" width="150.4" height="168" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="178.4" y="72" font-size="36" font-weight="700" fill="#1f2328">940+</text>
+<text x="178.4" y="98" font-size="12" fill="#59636e">Metrobank branches</text>
+<text x="178.4" y="115" font-size="12" fill="#59636e">on the system I led</text>
+<rect x="324.8" y="1" width="150.4" height="138" rx="8" fill="#ffffff" stroke="#d0d7de"/>
 <rect x="340.8" y="18" width="28" height="3" rx="1.5" fill="#0969da"/>
-<text x="340.8" y="76" font-size="38" font-weight="700" fill="#1f2328">20%</text>
-<text x="340.8" y="104" font-size="12.5" fill="#59636e">faster trading platform</text>
-<text x="340.8" y="122" font-size="12.5" fill="#59636e">after Lighthouse</text>
-<text x="340.8" y="140" font-size="12.5" fill="#59636e">profiling</text>
-<rect x="487.2" y="1" width="150.4" height="168" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="340.8" y="72" font-size="36" font-weight="700" fill="#1f2328">20%</text>
+<text x="340.8" y="98" font-size="12" fill="#59636e">Faster trading</text>
+<text x="340.8" y="115" font-size="12" fill="#59636e">platform</text>
+<rect x="487.2" y="1" width="150.4" height="138" rx="8" fill="#ffffff" stroke="#d0d7de"/>
 <rect x="503.2" y="18" width="28" height="3" rx="1.5" fill="#0969da"/>
-<text x="503.2" y="76" font-size="38" font-weight="700" fill="#1f2328">10%</text>
-<text x="503.2" y="104" font-size="12.5" fill="#59636e">faster project setup</text>
-<text x="503.2" y="122" font-size="12.5" fill="#59636e">with a Node.js</text>
-<text x="503.2" y="140" font-size="12.5" fill="#59636e">scaffolding script</text>
-<rect x="649.6" y="1" width="150.4" height="168" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="503.2" y="72" font-size="36" font-weight="700" fill="#1f2328">10%</text>
+<text x="503.2" y="98" font-size="12" fill="#59636e">Faster project</text>
+<text x="503.2" y="115" font-size="12" fill="#59636e">setup</text>
+<rect x="649.6" y="1" width="150.4" height="138" rx="8" fill="#ffffff" stroke="#d0d7de"/>
 <rect x="665.6" y="18" width="28" height="3" rx="1.5" fill="#0969da"/>
-<text x="665.6" y="76" font-size="38" font-weight="700" fill="#1f2328">10+</text>
-<text x="665.6" y="104" font-size="12.5" fill="#59636e">production apps</text>
-<text x="665.6" y="122" font-size="12.5" fill="#59636e">debugged using</text>
-<text x="665.6" y="140" font-size="12.5" fill="#59636e">server logs</text>
+<text x="665.6" y="72" font-size="36" font-weight="700" fill="#1f2328">10+</text>
+<text x="665.6" y="98" font-size="12" fill="#59636e">Production apps</text>
+<text x="665.6" y="115" font-size="12" fill="#59636e">supported</text>
 </svg>
